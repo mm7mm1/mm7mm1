@@ -1,27 +1,26 @@
-**Data engineer** · Google Cloud, BigQuery, Snowflake, Python, SQL, dbt
+## Data Engineer
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/anastasiia-kukhar-mm7mm1)
+I design, build and operate cloud data platforms, primarily working with BigQuery and Snowflake. My work spans data integration, warehouse architecture, analytics engineering and infrastructure automation.
 
-I build data platforms end to end: ingestion from ad platforms and SaaS APIs, warehouse modelling,
-orchestration, CI/CD and monitoring.
+I care about how data systems behave in production — how they recover from failures, handle changing source data and evolve without disrupting downstream consumers.
 
-**Recent work: reporting platform for a media agency.** I designed and built it, then migrated it
-off a legacy GCP project while the client dashboards kept running.
+**Python · SQL · Google Cloud · BigQuery · Snowflake · dbt · Terraform**
 
-- 45 Cloud Functions and 8 Cloud Run jobs pulling Google Ads, DV360, CM360, Meta, TikTok,
-  a regional ad network and Google Sheets
-- BigQuery: 150 bronze, silver and gold tables, ~2.4 billion rows, 50+ SQL models
-- Old and new pipelines ran side by side; ~90 table pairs were reconciled before the cut-over
+### Selected projects
 
-**Selected work**
+| Project | Focus |
+|---|---|
+| [adtech-data-platform](https://github.com/mm7mm1/adtech-data-platform) | Advertising data infrastructure, warehouse architecture and production migration |
+| [zoho-bq-sync](https://github.com/mm7mm1/zoho-bq-sync) | Incremental replication, transactional consistency and schema evolution |
+| [brand-pulse](https://github.com/mm7mm1/brand-pulse) | Analytics engineering, portable dbt models and infrastructure as code |
+| [client-portal-api](https://github.com/mm7mm1/client-portal-api) | Multi-tenant backend architecture, authentication and authorization |
 
-- [**adtech-data-platform**](https://github.com/mm7mm1/adtech-data-platform) - that platform's
-  architecture, rebuilt from scratch on synthetic data: rolling-window rewrites, failed accounts
-  skipped instead of cleared, models swapped in only after their checks pass
-- [**zoho-bq-sync**](https://github.com/mm7mm1/zoho-bq-sync) - CRM to BigQuery sync whose checkpoint
-  commits in the same transaction as the data; versioned MERGE, drift-safe pagination, additive
-  schema evolution
-- [**brand-pulse**](https://github.com/mm7mm1/brand-pulse) - one dbt project on DuckDB and BigQuery
-  over a parquet lake, GCP managed with Terraform
-- [**client-portal-api**](https://github.com/mm7mm1/client-portal-api) - multi-tenant FastAPI backend:
-  Keycloak for identity, authorization owned by the app and scoped per organization
+### Production case study
+
+I designed and migrated a reporting platform for a media agency on Google Cloud, covering ~2.4 billion rows, 150 BigQuery tables and 50+ SQL models. Client dashboards remained operational throughout the migration.
+
+[Architecture and engineering decisions →](https://github.com/mm7mm1/adtech-data-platform)
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/anastasiia-kukhar-mm7mm1)

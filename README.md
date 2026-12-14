@@ -1,14 +1,17 @@
-**Data engineer** · Google Cloud, BigQuery, Python, SQL, dbt
+**Data engineer** · Google Cloud, BigQuery, Snowflake, Python, SQL, dbt
 
-I designed and built the reporting data platform of a media agency, then migrated it off a legacy
-GCP project while the client dashboards kept running. I owned the architecture, every collector,
-the silver and gold models, CI/CD, monitoring and the migration.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/anastasiia-kukhar-mm7mm1)
 
-- 45 Cloud Functions and 8 Cloud Run jobs on 71 schedules, pulling Google Ads, DV360, CM360, Meta,
-  TikTok, a regional ad network and Google Sheets
+I build data platforms end to end: ingestion from ad platforms and SaaS APIs, warehouse modelling,
+orchestration, CI/CD and monitoring.
+
+**Recent work: reporting platform for a media agency.** I designed and built it, then migrated it
+off a legacy GCP project while the client dashboards kept running.
+
+- 45 Cloud Functions and 8 Cloud Run jobs pulling Google Ads, DV360, CM360, Meta, TikTok,
+  a regional ad network and Google Sheets
 - BigQuery: 150 bronze, silver and gold tables, ~2.4 billion rows, 50+ SQL models
-- Old and new pipelines ran side by side; ~90 bronze table pairs were reconciled before the cut-over
-- 155 merged pull requests in five months; CI deploys only the packages a change reaches
+- Old and new pipelines ran side by side; ~90 table pairs were reconciled before the cut-over
 
 **Selected work**
 

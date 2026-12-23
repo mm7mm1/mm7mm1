@@ -17,7 +17,7 @@ I focus on what happens when a source revises last month’s data, a scheduled r
 
 ### Production migration
 
-I built and later migrated a media agency’s reporting platform on Google Cloud. Its BigQuery warehouse held **~2.4 billion rows across 150 tables**. I ran both pipelines in parallel and reconciled about 90 pairs of bronze tables before cutover. Client dashboards stayed online throughout.
+I built and later migrated a media agency’s reporting platform on Google Cloud. Its BigQuery warehouse held **2+ billion rows across 100+ tables**. I ran both pipelines in parallel and reconciled 80+ pairs of bronze tables before cutover. Client dashboards stayed online throughout.
 
 [Migration case study and synthetic demo](https://github.com/mm7mm1/adtech-data-platform/blob/main/docs/migration.md)
 
